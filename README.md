@@ -16,7 +16,7 @@ Ask: `Build a Bot API webhook that safely handles duplicate updates.`
 
 **[Detailed docs →](https://skills.sshlg.me/skills/telegram-dev/)**
 
-**[Docs, and every skill →](https://skills.sshlg.me/)** · [this skill's page](https://skills.sshlg.me/skills/telegram-dev/) · [follow @sshlg93 on X](https://x.com/intent/follow?screen_name=sshlg93)
+**[Docs, and every skill →](https://skills.sshlg.me/)** · [this skill's page](https://skills.sshlg.me/skills/telegram-dev/) · [follow @sshlg93 on X](https://x.com/sshlg93)
 
 Loads in **DeepSeek Harness** (`dsh`) with **no plugin to write**: it reads the
 Agent Skills standard directly, scanning `~/.agents/skills` — where `npx skills
@@ -147,7 +147,7 @@ vulnerability, see [SECURITY.md](SECURITY.md).
 Built by ssheleg — [sshlg.me](https://sshlg.me)
 
 - X / Twitter — [@sshlg93](https://x.com/sshlg93) ·
-  [follow in one click](https://x.com/intent/follow?screen_name=sshlg93)
+  [follow in one click](https://x.com/sshlg93)
 
 ## License
 
