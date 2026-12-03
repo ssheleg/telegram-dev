@@ -1,3 +1,9 @@
+## v0.5.7 (2026-12-03): the verification ledger records the X-link release
+
+- **The ledger's newest section is the shipped version again.** 0.5.6 changed README's link to @sshlg93 and
+  added no section to `docs/evidence/verification.md`, so the ledger still described an older version; the hub's
+  validator counts that as a lagging ledger. This release adds the section. Nothing else changes.
+
 ## v0.5.6 (2026-12-02): the X link opens the profile, not the follow dialog
 
 - **README's link to @sshlg93 is the profile itself.** It pointed at `x.com/intent/follow`, which

@@ -1,5 +1,11 @@
 # Verification evidence — telegram-dev
 
+## v0.5.7: the X-link release recorded (2026-12-03)
+
+Covers 0.5.6 and 0.5.7. README's link to @sshlg93 is `https://x.com/sshlg93` (owner order of 2026-12-02, relayed by
+the Fabric CEO). Evidence: `git grep -n 'https://x\.com/intent'` prints nothing at the tag; the version is 0.5.7 in
+every version place; the repository gate ran on the candidate tree on the Mac Studio through its build queue.
+
 ## v0.5.5: version re-pins read from their primary sources (2026-11-11)
 
 | Claim | Source read on 2026-11-11 | Scope |
